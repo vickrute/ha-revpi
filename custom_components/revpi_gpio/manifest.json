@@ -1,11 +1,11 @@
 {
   "domain": "revpi_gpio",
   "name": "Revolution Pi",
-  "version": "2.0.0",
+  "codeowners": ["@vickrute"],
   "config_flow": true,
   "documentation": "https://github.com/vickrute/ha-revpi",
+  "iot_class": "local_push",
   "issue_tracker": "https://github.com/vickrute/ha-revpi/issues",
   "requirements": ["revpimodio2>=2.5.3"],
-  "iot_class": "local_push",
-  "codeowners": ["@vickrute"]
+  "version": "2.0.0"
 }
