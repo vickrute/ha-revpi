@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar Revolution Pi",
+        "description": "Introduce la ruta al archivo PiCtory config.rsc. Deja los nombres de módulo en blanco para autodescubrir todos los módulos conectados.",
+        "data": {
+          "config_rsc": "Ruta a config.rsc",
+          "device_names": "Nombres de módulo específicos (opcional, separados por coma)"
+        }
+      }
+    },
+    "error": {
+      "file_not_found": "No se encuentra el archivo config.rsc en la ruta indicada.",
+      "cannot_connect": "No se puede inicializar RevPiModIO o acceder al bus de hardware."
+    },
+    "abort": {
+      "already_configured": "Este hardware Revolution Pi ya está configurado."
+    }
+  }
+}

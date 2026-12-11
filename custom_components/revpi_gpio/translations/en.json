@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Revolution Pi",
+        "description": "Enter the path to the PiCtory config.rsc file. Leave module names blank to automatically discover all connected modules.",
+        "data": {
+          "config_rsc": "Path to config.rsc",
+          "device_names": "Specific module names (optional, comma-separated)"
+        }
+      }
+    },
+    "error": {
+      "file_not_found": "The config.rsc file was not found at the specified path.",
+      "cannot_connect": "Could not initialize RevPiModIO or access hardware bus."
+    },
+    "abort": {
+      "already_configured": "This Revolution Pi hardware is already configured."
+    }
+  }
+}
