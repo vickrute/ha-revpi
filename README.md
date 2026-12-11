@@ -30,6 +30,14 @@ Industrial-grade Home Assistant integration for **KUNBUS Revolution Pi** control
 
 ---
 
+## Screenshots
+
+### Base Controller & Connected Expansion Modules (`via_device` hierarchy)
+
+![Revolution Pi Connect device page in Home Assistant showing diagnostics and connected expansion modules](docs/images/revpi-connect-device.png)
+
+---
+
 ## Supported Hardware
 
 | Category | Modules |
